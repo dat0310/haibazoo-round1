@@ -1,0 +1,15 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+}
+
+#root {
+  width: min(100%, 900px);
+}

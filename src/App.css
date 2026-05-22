@@ -1,0 +1,89 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #222;
+}
+
+.status {
+  margin: 0;
+  font-size: 28px;
+}
+
+.status-idle,
+.status-playing {
+  color: #111;
+}
+
+.status-cleared {
+  color: #1d9d59;
+}
+
+.status-over {
+  color: #d64545;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+}
+
+.field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.field input {
+  width: 90px;
+  padding: 6px 8px;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.buttons button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background: #fff;
+  cursor: pointer;
+}
+
+.buttons button:hover {
+  background: #f0f0f0;
+}
+
+.board {
+  position: relative;
+  border: 2px solid #999;
+  background: #fafafa;
+  overflow: hidden;
+}
+
+.circle {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid #555;
+  background: #fff;
+  padding: 0;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  user-select: none;
+  transition: opacity 0.25s ease;
+}
+
+.circle.fade {
+  opacity: 0;
+  pointer-events: none;
+}
